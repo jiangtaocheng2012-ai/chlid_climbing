@@ -1,0 +1,8 @@
+
+{
+  "name": "杭州亲子爬山趣",
+  "description": "专为杭州妈妈设计的亲子爬山攻略与自然探索工具。包含精选路线、交通指南、植物识别等功能。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
